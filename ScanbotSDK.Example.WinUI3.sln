@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScanbotSDK.Example.WinUI3", "ScanbotSDK.Example.WinUI3.csproj", "{E2AB1F88-952B-245A-8FB9-F659B1172A35}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E2AB1F88-952B-245A-8FB9-F659B1172A35}.Debug|x64.ActiveCfg = Debug|x64
+		{E2AB1F88-952B-245A-8FB9-F659B1172A35}.Debug|x64.Build.0 = Debug|x64
+		{E2AB1F88-952B-245A-8FB9-F659B1172A35}.Debug|x64.Deploy.0 = Debug|x64
+		{E2AB1F88-952B-245A-8FB9-F659B1172A35}.Release|x64.ActiveCfg = Release|x64
+		{E2AB1F88-952B-245A-8FB9-F659B1172A35}.Release|x64.Build.0 = Release|x64
+		{E2AB1F88-952B-245A-8FB9-F659B1172A35}.Release|x64.Deploy.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {277E6A32-4C02-464F-9E26-9BB7156E070B}
+	EndGlobalSection
+EndGlobal
